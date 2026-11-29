@@ -37,19 +37,28 @@ The sample record demonstrates an `accept_with_changes` review, with a failed bo
 ```text
 src/reviewbench/       Validation, report rendering, and CLI
 examples/              Synthetic evaluation record
-.github/workflows/     Lightweight CI checks
+tests/                 pytest suite: validation, consistency rules, rendering, CLI
+.github/workflows/     CI: ruff lint + pytest with coverage on Python 3.11–3.13
 docs/                  Format and design notes
 ```
 
 ## Development
 
 ```bash
-python -m pip install -e .
-python -m compileall -q src
+python -m pip install -e ".[dev]"
+ruff check .
+pytest --cov=reviewbench        # 35 tests, coverage gate at 90%
 reviewbench validate examples/sample-evaluation.json
 ```
 
+CI runs the same lint, tests and a CLI smoke test on every push across Python 3.11, 3.12 and 3.13.
+
 The input format is documented in [`docs/evaluation-format.md`](docs/evaluation-format.md). The example report is a teaching aid, not an authoritative grading key. Reviewers should record what they actually verified and distinguish observed evidence from assumptions.
+
+## Changelog
+
+- **0.2.0**: verdict-consistency rules (an `accept` cannot hide a failed check or a critical/high finding; a `reject` must cite evidence), Markdown table escaping for `|` and line breaks, testable `main(argv)`, a pytest suite with a 90% coverage gate, and multi-version CI.
+- **0.1.0**: initial schema validation, Markdown rendering and CLI.
 
 ## Roadmap
 
