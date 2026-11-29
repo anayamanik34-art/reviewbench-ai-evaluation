@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reviewbench"
+version = "0.1.0"
+description = "A deterministic CLI for validating and rendering structured AI code evaluations."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "ReviewBench contributors" }]
+keywords = ["code-review", "evaluation", "ai", "cli"]
+
+[project.scripts]
+reviewbench = "reviewbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
