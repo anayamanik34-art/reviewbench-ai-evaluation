@@ -1,5 +1,7 @@
 # ReviewBench
 
+[![CI](https://github.com/anayamanik34-art/reviewbench-ai-evaluation/actions/workflows/quality.yml/badge.svg)](https://github.com/anayamanik34-art/reviewbench-ai-evaluation/actions/workflows/quality.yml)
+
 **A small, deterministic workbench for explaining whether code is correct and reviewable.** ReviewBench validates structured evaluation records and renders them as shareable Markdown. It never executes submitted code and does not use an LLM to invent a verdict: reviewers own the judgment, while the tool keeps the evidence and format consistent.
 
 ## Why this project
