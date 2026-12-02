@@ -4,6 +4,10 @@
 
 **A small, deterministic workbench for explaining whether code is correct and reviewable.** ReviewBench validates structured evaluation records and renders them as shareable Markdown. It never executes submitted code and does not use an LLM to invent a verdict: reviewers own the judgment, while the tool keeps the evidence and format consistent.
 
+## Architecture
+
+See [the architecture and processing-flow notes](docs/architecture.md) for the validation boundary, rendering pipeline, failure behavior, and scope.
+
 ## Why this project
 
 AI code-evaluation work depends on spotting defects, weighing severity, checking edge cases, and explaining a decision clearly. ReviewBench makes those habits visible in a reproducible artifact. The included example is synthetic portfolio material, not a client or employer review.
