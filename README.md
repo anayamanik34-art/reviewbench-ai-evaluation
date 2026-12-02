@@ -77,3 +77,7 @@ ReviewBench is a command-line tool, so it has no graphical interface screenshot.
 ## Business value
 
 A consistent, evidence-linked review format can make code assessments easier to explain, compare, and audit while keeping the final judgment with the human reviewer.
+
+## Tech stack
+
+Python 3.11+ · JSON evaluation records · command-line interface · pytest · Ruff.
