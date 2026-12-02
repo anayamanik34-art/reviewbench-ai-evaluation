@@ -70,3 +70,10 @@ The input format is documented in [`docs/evaluation-format.md`](docs/evaluation-
 
 MIT. See [`LICENSE`](LICENSE).
 
+## Screenshots and examples
+
+ReviewBench is a command-line tool, so it has no graphical interface screenshot. Review the [sample evaluation record](examples/sample-evaluation.json) and its [rendered Markdown report](examples/task-py-pagination-001.md) to see the output format.
+
+## Business value
+
+A consistent, evidence-linked review format can make code assessments easier to explain, compare, and audit while keeping the final judgment with the human reviewer.
